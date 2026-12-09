@@ -1,0 +1,301 @@
+Order Date,Product Category,Product Name,Region,Sales Amount,Quantity Sold,Profit
+2025-08-08,Stationery,Art Kit,Rural,4099.13,6,661.65
+2025-03-07,Furniture,Bookshelf,Central,26026.68,1,4111.57
+2025-07-09,Electronics,Monitor,Rural,37303.31,4,3951.51
+2025-12-05,Groceries,Wheat Flour,Metro,619.7,4,115.88
+2025-12-09,Electronics,Tablet,Central,40588.82,5,8551.11
+2025-08-14,Furniture,Bookshelf,Metro,33430.55,8,7438.1
+2025-03-17,Stationery,Notebook,Coastal,5089.92,3,558.49
+2025-02-07,Stationery,Notebook,Rural,6907.62,7,1086.78
+2025-04-04,Furniture,Sofa,Rural,20971.36,2,2341.08
+2025-03-01,Stationery,File Folder,Central,7940.96,6,1630.29
+2025-08-07,Electronics,Keyboard,Central,122955.29,7,27510.39
+2025-08-14,Furniture,Dining Table,Central,96654.36,5,12028.43
+2025-10-10,Furniture,Bookshelf,Central,125656.01,6,24631.24
+2025-10-09,Furniture,Office Chair,Rural,47787.93,7,3593.22
+2025-05-19,Stationery,Art Kit,Coastal,846.83,6,138.57
+2025-09-25,Furniture,Study Table,Metro,37103.62,6,3269.18
+2025-08-13,Groceries,Rice Bag,Central,1923.12,6,255.84
+2025-10-24,Stationery,Art Kit,Coastal,787.11,1,135.52
+2025-12-24,Furniture,Sofa,Central,73478.87,6,7914.83
+2025-02-09,Furniture,Study Table,Central,63027.87,3,7536.91
+2025-05-08,Furniture,Office Chair,Central,91642.11,7,21237.69
+2025-10-04,Electronics,Monitor,Rural,10087.28,6,888.86
+2025-05-09,Groceries,Tea Powder,Rural,1707.27,1,167.82
+2025-06-12,Stationery,Art Kit,Central,4964.4,5,499.16
+2025-02-15,Groceries,Rice Bag,Rural,5280.45,7,1087.16
+2025-01-14,Footwear,Slippers,Central,6168.76,2,907.6
+2025-12-23,Footwear,Slippers,Metro,16485.72,6,4005.5
+2025-01-06,Stationery,Pencil Box,Rural,2711.81,7,197.03
+2025-10-24,Stationery,Pencil Box,Coastal,2568.13,5,613.9
+2025-11-13,Footwear,Formal Shoes,Metro,6495.43,2,1225.43
+2025-03-09,Stationery,Pen Set,Rural,8147.89,7,1333.32
+2025-05-20,Footwear,Slippers,Metro,9997.28,3,917.37
+2025-05-28,Electronics,Printer,Central,28786.41,3,4488.59
+2025-02-16,Groceries,Tea Powder,Central,3062.94,2,622.64
+2025-10-20,Electronics,Monitor,Rural,107789.49,5,14739.05
+2025-05-19,Electronics,Printer,Metro,125918.14,7,24315.31
+2025-12-10,Furniture,Dining Table,Coastal,152768.98,6,35894.06
+2025-06-29,Groceries,Tea Powder,Coastal,544.55,2,135.7
+2025-01-29,Electronics,Keyboard,Coastal,11245.89,1,2103.86
+2025-04-09,Footwear,Sandals,Central,4755.97,3,411.21
+2025-05-30,Electronics,Keyboard,Metro,77317.15,6,6605.1
+2025-03-27,Footwear,Sandals,Coastal,48010.02,8,11807.24
+2025-04-01,Footwear,Boots,Rural,10812.22,6,2583.09
+2025-12-21,Stationery,Pencil Box,Central,1469.93,1,222.73
+2025-08-19,Stationery,File Folder,Rural,7332.29,6,931.41
+2025-11-18,Footwear,Formal Shoes,Rural,6489.67,1,877.09
+2025-10-11,Electronics,Keyboard,Coastal,68865.46,7,13682.97
+2025-01-07,Furniture,Study Table,Rural,5464.17,3,1161.78
+2025-11-16,Groceries,Sugar,Central,3659.68,3,270.88
+2025-06-25,Footwear,Formal Shoes,Rural,35458.61,8,6885.47
+2025-11-29,Groceries,Rice Bag,Central,3243.28,2,485.74
+2025-06-12,Furniture,Dining Table,Metro,13153.02,1,2625.89
+2025-07-04,Electronics,Monitor,Central,13466.85,2,2693.55
+2025-04-25,Stationery,Pen Set,Central,3069.26,2,272.78
+2025-02-22,Groceries,Tea Powder,Central,772.63,3,108.74
+2025-01-09,Furniture,Sofa,Rural,51621.69,2,9177.31
+2025-09-18,Footwear,Slippers,Central,19232.95,6,3409.45
+2025-03-16,Stationery,Pencil Box,Rural,848.38,3,119.85
+2025-08-05,Groceries,Rice Bag,Central,2340.91,3,270.31
+2025-01-04,Footwear,Slippers,Coastal,3525.56,3,675.25
+2025-07-15,Electronics,Monitor,Central,15664.03,1,1057.62
+2025-01-18,Groceries,Cooking Oil,Coastal,219.11,1,53.61
+2025-12-07,Footwear,Slippers,Rural,6158.5,1,976.42
+2025-06-27,Electronics,Keyboard,Coastal,2388.17,1,529.63
+2025-05-15,Electronics,Tablet,Coastal,93627.76,5,21566.95
+2025-10-24,Stationery,Notebook,Metro,5764.48,8,536.55
+2025-05-27,Groceries,Rice Bag,Coastal,314.99,1,25.38
+2025-11-10,Electronics,Monitor,Metro,25880.95,4,3531.23
+2025-06-25,Stationery,Art Kit,Central,5453.38,7,1189.52
+2025-09-15,Footwear,Sports Shoes,Rural,21951.05,5,2292.8
+2025-02-06,Groceries,Rice Bag,Rural,11464.57,8,1021.96
+2025-02-04,Groceries,Rice Bag,Coastal,2227.18,8,222.69
+2025-02-22,Electronics,Printer,Rural,20204.77,3,2506.37
+2025-02-19,Groceries,Tea Powder,Central,1514.07,2,154.29
+2025-01-28,Electronics,Tablet,Metro,16853.92,1,2339.99
+2025-12-03,Groceries,Tea Powder,Metro,6226.17,6,946.16
+2025-06-24,Footwear,Slippers,Central,10415.54,7,2064.7
+2025-01-31,Electronics,Keyboard,Central,114099.83,7,19006.72
+2025-10-12,Footwear,Slippers,Metro,1657.95,4,236.2
+2025-04-08,Footwear,Formal Shoes,Rural,6234.68,1,1389.34
+2025-07-05,Footwear,Boots,Central,6588.72,4,1351.0
+2025-01-07,Electronics,Tablet,Rural,10365.79,4,2091.03
+2025-05-30,Stationery,Art Kit,Coastal,1463.93,1,284.68
+2025-12-07,Electronics,Monitor,Rural,73729.52,5,11469.01
+2025-01-29,Footwear,Slippers,Rural,3337.01,2,725.18
+2025-06-20,Furniture,Bookshelf,Coastal,81006.76,7,7431.52
+2025-01-12,Groceries,Tea Powder,Central,3945.02,3,749.73
+2025-02-27,Furniture,Dining Table,Coastal,62875.2,4,5722.32
+2025-04-27,Electronics,Keyboard,Coastal,35407.24,5,3519.93
+2025-10-01,Footwear,Boots,Rural,5214.05,3,377.45
+2025-10-18,Footwear,Boots,Metro,1523.87,3,198.04
+2025-07-22,Stationery,Pen Set,Coastal,10993.39,7,1246.67
+2025-01-16,Furniture,Dining Table,Coastal,154319.65,8,25136.83
+2025-07-13,Stationery,Pencil Box,Coastal,7054.28,7,909.09
+2025-04-30,Groceries,Cooking Oil,Metro,9160.42,8,1220.62
+2025-10-30,Stationery,File Folder,Central,250.93,1,59.18
+2025-06-20,Stationery,Notebook,Coastal,3021.32,3,256.88
+2025-12-12,Stationery,Art Kit,Coastal,12009.44,7,1681.97
+2025-10-06,Stationery,Pencil Box,Rural,4278.63,8,406.39
+2025-07-30,Groceries,Wheat Flour,Central,4708.46,4,650.63
+2025-11-13,Electronics,Mouse,Rural,65786.81,5,10806.18
+2025-02-24,Stationery,File Folder,Metro,2844.87,4,242.86
+2025-06-25,Groceries,Sugar,Central,12149.63,7,2787.41
+2025-05-19,Electronics,Printer,Metro,112438.35,6,14661.43
+2025-06-28,Electronics,Keyboard,Coastal,20263.93,3,1550.75
+2025-12-17,Groceries,Tea Powder,Coastal,4810.33,4,720.49
+2025-02-24,Electronics,Mouse,Rural,74921.15,5,13130.12
+2025-09-05,Stationery,Notebook,Metro,8665.03,6,919.35
+2025-11-24,Stationery,File Folder,Metro,2070.22,3,309.95
+2025-09-05,Electronics,Keyboard,Rural,33137.57,2,3857.35
+2025-02-26,Stationery,Art Kit,Central,9255.09,6,1484.06
+2025-04-25,Stationery,File Folder,Metro,3491.35,4,753.73
+2025-10-03,Stationery,File Folder,Central,3001.84,6,451.15
+2025-12-10,Electronics,Keyboard,Coastal,137675.62,7,32306.93
+2025-02-01,Stationery,Pencil Box,Coastal,9683.02,6,2324.79
+2025-10-11,Groceries,Wheat Flour,Coastal,3279.95,6,400.94
+2025-12-05,Groceries,Tea Powder,Coastal,5792.24,4,845.85
+2025-06-21,Groceries,Sugar,Rural,1583.44,1,174.4
+2025-04-26,Groceries,Cooking Oil,Rural,6218.87,4,872.93
+2025-03-01,Groceries,Rice Bag,Rural,105.44,1,6.81
+2025-06-03,Stationery,File Folder,Coastal,8347.56,7,1234.0
+2025-10-13,Electronics,Tablet,Central,50841.08,5,10840.39
+2025-01-21,Electronics,Keyboard,Coastal,20280.02,2,1697.57
+2025-10-26,Footwear,Sandals,Central,3986.45,1,731.68
+2025-12-17,Furniture,Bookshelf,Rural,35655.54,7,5003.69
+2025-09-06,Electronics,Monitor,Rural,122356.96,7,24880.76
+2025-11-10,Stationery,Notebook,Rural,2421.36,3,536.32
+2025-08-31,Furniture,Office Chair,Metro,26767.77,1,3563.16
+2025-06-30,Footwear,Formal Shoes,Metro,2537.11,1,336.37
+2025-09-10,Stationery,Pencil Box,Central,9234.12,6,1128.18
+2025-02-08,Electronics,Monitor,Metro,131284.43,6,8853.69
+2025-05-23,Furniture,Study Table,Coastal,29941.57,2,4577.51
+2025-09-29,Groceries,Sugar,Central,4785.99,3,523.37
+2025-06-03,Groceries,Rice Bag,Central,861.22,8,117.39
+2025-06-27,Stationery,Notebook,Rural,2232.18,2,285.6
+2025-09-28,Furniture,Dining Table,Metro,51438.6,2,4829.57
+2025-04-09,Electronics,Mouse,Coastal,89927.6,6,20035.23
+2025-12-10,Groceries,Cooking Oil,Rural,1749.79,6,192.37
+2025-01-21,Electronics,Printer,Coastal,52463.84,5,6546.49
+2025-06-04,Electronics,Keyboard,Metro,20537.99,4,3109.82
+2025-01-02,Stationery,File Folder,Rural,1662.1,1,344.22
+2025-01-29,Groceries,Cooking Oil,Central,1001.25,4,199.26
+2025-02-26,Electronics,Tablet,Central,55488.83,4,13139.93
+2025-01-01,Furniture,Dining Table,Central,10219.21,1,1440.54
+2025-01-29,Electronics,Keyboard,Metro,41739.28,3,4271.68
+2025-06-18,Electronics,Keyboard,Metro,54111.84,7,8908.23
+2025-05-08,Furniture,Sofa,Rural,145010.96,7,24716.68
+2025-01-05,Electronics,Mouse,Central,2129.13,7,361.16
+2025-12-08,Groceries,Cooking Oil,Rural,137.15,1,13.32
+2025-01-23,Stationery,Notebook,Coastal,6531.56,4,1575.65
+2025-09-18,Groceries,Tea Powder,Metro,3253.55,5,508.08
+2025-12-19,Stationery,Pencil Box,Central,1586.52,2,333.49
+2025-04-18,Furniture,Sofa,Central,88964.35,7,21916.62
+2025-11-04,Footwear,Formal Shoes,Metro,3210.59,1,533.18
+2025-01-03,Stationery,Art Kit,Metro,3426.17,4,767.91
+2025-05-19,Footwear,Formal Shoes,Rural,17983.05,3,2872.82
+2025-08-27,Furniture,Bookshelf,Metro,10808.08,4,1775.2
+2025-09-09,Groceries,Cooking Oil,Rural,3441.22,2,790.84
+2025-05-16,Furniture,Sofa,Metro,17181.4,6,2884.3
+2025-12-27,Stationery,Pencil Box,Rural,1036.52,6,219.91
+2025-06-29,Groceries,Wheat Flour,Coastal,3630.15,6,789.58
+2025-08-21,Furniture,Office Chair,Central,179493.12,8,20449.13
+2025-11-03,Electronics,Tablet,Coastal,107949.84,5,25915.83
+2025-03-14,Groceries,Sugar,Central,1562.07,4,207.11
+2025-02-02,Electronics,Tablet,Metro,23037.24,7,4025.48
+2025-07-07,Groceries,Cooking Oil,Rural,6276.85,5,629.39
+2025-11-02,Stationery,Art Kit,Rural,349.33,3,62.35
+2025-07-19,Furniture,Office Chair,Metro,135287.07,6,32417.73
+2025-12-14,Furniture,Study Table,Metro,20746.11,6,1952.02
+2025-11-27,Groceries,Wheat Flour,Central,1326.4,5,291.41
+2025-07-18,Stationery,File Folder,Rural,3129.23,2,502.72
+2025-01-28,Footwear,Sports Shoes,Metro,4165.26,2,958.48
+2025-04-05,Electronics,Keyboard,Rural,39361.17,2,7296.82
+2025-12-10,Footwear,Sandals,Coastal,7200.71,2,1145.05
+2025-08-01,Footwear,Sandals,Rural,1845.6,5,390.54
+2025-09-09,Electronics,Mouse,Coastal,2155.07,1,466.02
+2025-09-23,Furniture,Office Chair,Central,18638.43,2,4036.57
+2025-09-08,Furniture,Bookshelf,Rural,74405.77,6,14173.87
+2025-01-27,Electronics,Mouse,Coastal,115312.02,6,15340.1
+2025-08-05,Footwear,Sports Shoes,Rural,8715.94,5,1711.56
+2025-04-15,Electronics,Printer,Metro,62081.91,4,11099.82
+2025-02-10,Stationery,Pen Set,Metro,2815.55,6,246.03
+2025-01-17,Electronics,Keyboard,Rural,80506.04,7,18404.36
+2025-01-10,Electronics,Printer,Rural,51260.41,5,5064.91
+2025-01-19,Groceries,Sugar,Metro,403.55,1,30.03
+2025-03-15,Furniture,Bookshelf,Coastal,108261.35,7,13976.92
+2025-10-26,Electronics,Printer,Rural,40479.86,2,2788.52
+2025-11-13,Groceries,Cooking Oil,Rural,2930.79,5,303.1
+2025-07-09,Stationery,Art Kit,Central,6359.31,5,1378.13
+2025-11-04,Groceries,Sugar,Rural,288.03,2,30.44
+2025-07-21,Stationery,Art Kit,Rural,1166.56,2,103.71
+2025-10-30,Furniture,Sofa,Central,35639.05,4,2307.1
+2025-04-24,Footwear,Sandals,Coastal,3266.32,1,632.05
+2025-10-27,Groceries,Cooking Oil,Coastal,9797.44,7,805.16
+2025-03-18,Groceries,Tea Powder,Metro,2017.22,7,145.73
+2025-03-22,Furniture,Office Chair,Rural,48519.06,2,8485.42
+2025-09-12,Footwear,Slippers,Coastal,26333.21,8,2280.07
+2025-10-07,Groceries,Rice Bag,Coastal,2234.6,3,437.64
+2025-04-29,Furniture,Dining Table,Central,77996.3,3,18163.87
+2025-10-19,Footwear,Formal Shoes,Metro,25740.48,4,5580.65
+2025-09-13,Electronics,Tablet,Coastal,7839.56,1,724.64
+2025-07-03,Footwear,Sports Shoes,Rural,2371.14,2,370.6
+2025-07-15,Furniture,Study Table,Rural,138269.7,6,32343.54
+2025-07-31,Furniture,Office Chair,Metro,146268.81,6,14750.74
+2025-06-13,Electronics,Monitor,Central,100828.5,8,12359.98
+2025-01-05,Groceries,Sugar,Rural,2316.75,2,157.39
+2025-07-17,Footwear,Slippers,Metro,10900.94,2,2286.6
+2025-07-04,Electronics,Mouse,Metro,5102.5,3,633.44
+2025-05-20,Footwear,Sports Shoes,Central,17872.3,8,2561.68
+2025-11-19,Footwear,Sandals,Central,24848.9,6,4586.13
+2025-03-10,Groceries,Sugar,Metro,700.35,2,112.41
+2025-06-10,Stationery,File Folder,Coastal,3045.8,5,735.27
+2025-06-03,Stationery,Pencil Box,Coastal,2091.79,2,331.39
+2025-08-08,Footwear,Slippers,Metro,10661.55,7,1431.61
+2025-07-30,Electronics,Monitor,Metro,29961.72,8,5412.36
+2025-01-16,Electronics,Mouse,Central,10579.78,1,2489.74
+2025-09-21,Groceries,Cooking Oil,Rural,5637.46,5,982.49
+2025-08-18,Groceries,Wheat Flour,Rural,5346.34,5,1222.33
+2025-03-08,Stationery,Pen Set,Rural,6474.38,4,1363.2
+2025-05-19,Furniture,Study Table,Coastal,36114.56,3,2690.92
+2025-04-29,Electronics,Mouse,Coastal,42331.58,2,2856.15
+2025-07-01,Electronics,Keyboard,Rural,150439.58,8,11264.59
+2025-12-06,Furniture,Sofa,Rural,31501.69,6,3992.04
+2025-07-26,Furniture,Bookshelf,Central,139933.68,7,32284.05
+2025-02-11,Electronics,Tablet,Central,24979.11,8,4266.38
+2025-08-25,Stationery,Pencil Box,Coastal,6103.29,5,1499.97
+2025-07-28,Groceries,Cooking Oil,Central,1554.82,1,143.91
+2025-10-07,Groceries,Cooking Oil,Central,2050.64,4,448.42
+2025-01-26,Stationery,File Folder,Central,14022.67,8,2902.96
+2025-11-28,Groceries,Rice Bag,Central,10138.66,6,2008.98
+2025-10-09,Furniture,Office Chair,Rural,57666.1,3,9927.1
+2025-06-10,Stationery,Pen Set,Coastal,997.71,7,162.35
+2025-02-12,Furniture,Sofa,Coastal,42827.57,6,8760.74
+2025-10-28,Furniture,Dining Table,Rural,191538.71,7,40194.39
+2025-10-23,Stationery,Pen Set,Rural,1656.58,1,278.13
+2025-11-04,Footwear,Boots,Metro,37269.27,8,9281.79
+2025-11-13,Groceries,Wheat Flour,Metro,1051.36,4,137.77
+2025-01-24,Electronics,Mouse,Coastal,21420.33,1,4275.59
+2025-01-11,Furniture,Dining Table,Metro,12043.82,1,911.58
+2025-01-26,Groceries,Tea Powder,Metro,2888.76,2,648.07
+2025-03-13,Electronics,Monitor,Metro,29244.25,2,2651.56
+2025-06-18,Furniture,Office Chair,Rural,40254.73,4,8975.64
+2025-12-07,Electronics,Tablet,Coastal,68042.11,8,7822.23
+2025-06-10,Furniture,Office Chair,Metro,22073.2,2,1630.31
+2025-06-12,Furniture,Office Chair,Metro,193327.88,7,23343.47
+2025-07-21,Stationery,Pen Set,Coastal,3158.1,2,268.16
+2025-06-02,Footwear,Formal Shoes,Coastal,4216.98,1,281.95
+2025-04-15,Electronics,Keyboard,Rural,42384.31,8,7354.53
+2025-08-24,Stationery,Notebook,Coastal,245.57,2,37.47
+2025-09-27,Electronics,Tablet,Coastal,36463.76,3,7527.91
+2025-09-14,Groceries,Cooking Oil,Coastal,6667.78,5,957.94
+2025-12-27,Footwear,Formal Shoes,Coastal,10140.6,3,1926.93
+2025-06-14,Footwear,Slippers,Coastal,6145.97,3,799.96
+2025-06-07,Stationery,Notebook,Central,11045.08,7,1879.64
+2025-10-31,Electronics,Keyboard,Central,14878.96,1,2728.73
+2025-07-08,Footwear,Formal Shoes,Metro,34440.27,7,3031.7
+2025-07-05,Electronics,Keyboard,Central,95712.96,5,6701.34
+2025-06-29,Footwear,Sports Shoes,Coastal,11600.68,2,1582.23
+2025-08-17,Furniture,Bookshelf,Rural,67981.23,4,9821.46
+2025-03-25,Electronics,Keyboard,Rural,150052.47,7,27508.88
+2025-03-10,Groceries,Tea Powder,Central,7926.53,6,687.59
+2025-12-17,Electronics,Keyboard,Central,16299.66,3,3357.09
+2025-03-13,Stationery,File Folder,Central,1545.91,1,231.59
+2025-03-30,Furniture,Office Chair,Metro,6695.46,1,1065.01
+2025-09-24,Furniture,Office Chair,Metro,6994.52,1,1198.03
+2025-07-28,Groceries,Cooking Oil,Coastal,1527.92,3,171.56
+2025-01-04,Footwear,Sandals,Coastal,38032.1,7,7733.52
+2025-04-13,Electronics,Mouse,Metro,117599.41,8,20582.97
+2025-10-07,Furniture,Sofa,Coastal,65466.87,6,7310.78
+2025-11-20,Electronics,Mouse,Rural,5551.05,1,743.29
+2025-02-16,Groceries,Tea Powder,Coastal,7855.88,8,697.93
+2025-03-29,Stationery,Pen Set,Coastal,12658.26,8,988.83
+2025-12-11,Electronics,Tablet,Metro,15100.31,1,1277.01
+2025-07-23,Footwear,Formal Shoes,Rural,10030.16,2,1450.06
+2025-08-24,Furniture,Sofa,Metro,92088.56,8,10475.27
+2025-02-03,Furniture,Study Table,Central,136995.18,5,18441.05
+2025-02-10,Furniture,Office Chair,Rural,93400.69,6,8593.06
+2025-07-07,Electronics,Printer,Central,14640.77,1,1976.87
+2025-03-29,Groceries,Wheat Flour,Central,5495.32,5,763.8
+2025-08-01,Furniture,Study Table,Rural,15339.2,8,1117.28
+2025-01-23,Footwear,Sandals,Metro,12055.98,4,2575.86
+2025-10-07,Footwear,Slippers,Metro,12581.6,5,1771.22
+2025-11-11,Electronics,Monitor,Rural,72394.89,7,9737.54
+2025-02-03,Electronics,Printer,Rural,4942.42,1,883.32
+2025-07-24,Groceries,Rice Bag,Metro,1791.57,1,381.44
+2025-10-11,Furniture,Study Table,Central,123917.36,7,14976.01
+2025-09-10,Electronics,Tablet,Coastal,3315.44,6,783.39
+2025-12-11,Groceries,Rice Bag,Rural,7537.44,8,1631.89
+2025-01-03,Electronics,Keyboard,Rural,146491.58,8,15020.48
+2025-09-28,Electronics,Monitor,Metro,45773.62,4,9357.28
+2025-07-07,Footwear,Formal Shoes,Rural,35690.68,8,5666.08
+2025-05-10,Furniture,Study Table,Metro,109816.65,7,18907.36
+2025-04-15,Stationery,Notebook,Coastal,6893.56,8,707.33
+2025-08-05,Stationery,Pencil Box,Metro,5795.63,8,823.44
+2025-05-03,Electronics,Monitor,Central,8678.07,1,2025.5
+2025-12-27,Stationery,File Folder,Coastal,9046.11,6,1515.93
+2025-06-15,Groceries,Rice Bag,Central,10219.99,8,1972.91
+2025-12-09,Furniture,Dining Table,Rural,68346.71,4,15269.58
+2025-03-02,Furniture,Study Table,Central,51439.45,2,3791.42
+2025-05-11,Footwear,Sports Shoes,Central,17135.99,8,4193.8
